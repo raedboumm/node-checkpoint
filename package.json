@@ -1,0 +1,20 @@
+{
+  "name": "node-checkpoint",
+  "version": "1.0.0",
+  "description": "Node.js checkpoint exercises",
+  "scripts": {
+    "hello": "node hello-world.js",
+    "server": "node server.js",
+    "fs": "node file-system.js",
+    "password": "node password-generator.js",
+    "email": "node --env-file=.env email-sender.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "generate-password": "^1.7.1",
+    "nodemailer": "^10.6.6"
+  }
+}
